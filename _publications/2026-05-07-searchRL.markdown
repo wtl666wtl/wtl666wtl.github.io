@@ -6,7 +6,9 @@ image: /images/searchRL_newnew.jpg
 categories: wtl
 author: "Tianle Wang"
 authors: "<strong>Tianle Wang</strong>, Zhaoyang Wang, Guangchen Lan, Xinpeng Wei, Sipeng Zhang, GuanWen Qiu, Abulhair Saparov"
-venue: "Preprint"
+venue: "The Fifteenth International Conference on Learning Representations"
+venue_short: "ICLR"
+venue_year: 2027
 summary: "A synthetic logical reasoning environment for studying RL scaling and transfer in long-horizon reasoning."
 code: https://github.com/wtl666wtl/ScaleLogic
 website: /projects/scalelogic/

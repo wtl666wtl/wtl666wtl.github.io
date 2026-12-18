@@ -57,7 +57,8 @@
             <img src="{{ site.baseurl }}/tn{{ post.image }}" alt="{{ post.title | escape }} — method overview" loading="lazy" decoding="async" width="220" height="150">
           </a>
           <div class="paper-content">
-            <div class="paper-meta"><span class="venue">{{ post.venue_short | default: post.venue }} {{ post.date | date: '%Y' }}</span></div>
+            {% assign paper_year = post.date | date: '%Y' %}
+            <div class="paper-meta"><span class="venue">{{ post.venue_short | default: post.venue }} {{ post.venue_year | default: paper_year }}</span></div>
             <h3 id="paper-{{ forloop.index }}"><a href="{{ post.arxiv }}">{{ post.title }}</a></h3>
             <p class="authors">{{ post.authors }}</p>
             <p class="paper-summary">{{ post.summary }}</p>
